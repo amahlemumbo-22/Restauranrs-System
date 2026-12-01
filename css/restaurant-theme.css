@@ -1,0 +1,310 @@
+:root {
+    --restaurant-ink: #26332a;
+    --restaurant-green: #294834;
+    --restaurant-green-deep: #203a29;
+    --restaurant-sage: #e8eee8;
+    --restaurant-cream: #f5f6f2;
+    --restaurant-muted: #788078;
+    --restaurant-border: #e5e9e3;
+    --restaurant-accent: #d6a45e;
+}
+
+html,
+body {
+    min-height: 100%;
+}
+
+body {
+    background: var(--restaurant-cream);
+    color: var(--restaurant-ink);
+    font-family: "Segoe UI", "Nunito", Arial, sans-serif;
+}
+
+#wrapper {
+    min-height: 100vh;
+}
+
+#content-wrapper,
+#content {
+    min-width: 0;
+    background: var(--restaurant-cream);
+}
+
+.bg-gradient-primary {
+    background-color: var(--restaurant-green-deep) !important;
+    background-image: linear-gradient(180deg, #294834 0%, #203a29 100%) !important;
+}
+
+.sidebar {
+    box-shadow: 8px 0 28px rgba(27, 47, 33, .09);
+}
+
+.sidebar .sidebar-brand {
+    min-height: 76px;
+    color: #fff;
+    font-size: 15px;
+    letter-spacing: .2px;
+}
+
+.sidebar .sidebar-brand-icon {
+    color: #f0c98e;
+}
+
+.sidebar .sidebar-heading {
+    color: rgba(255, 255, 255, .54);
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+.sidebar .nav-item .nav-link {
+    margin: 3px 12px;
+    padding: 12px 14px;
+    border-radius: 9px;
+    color: rgba(255, 255, 255, .76);
+    transition: background .16s ease, color .16s ease;
+}
+
+.sidebar .nav-item .nav-link i {
+    color: rgba(255, 255, 255, .64);
+}
+
+.sidebar .nav-item .nav-link:hover,
+.sidebar .nav-item.active .nav-link {
+    background: rgba(255, 255, 255, .13);
+    color: #fff;
+}
+
+.sidebar .nav-item .nav-link:hover i,
+.sidebar .nav-item.active .nav-link i {
+    color: #f0c98e;
+}
+
+.sidebar hr.sidebar-divider {
+    border-top-color: rgba(255, 255, 255, .12);
+}
+
+.topbar {
+    min-height: 76px;
+    margin-bottom: 1.5rem !important;
+    padding: 0 1.75rem;
+    border-bottom: 1px solid var(--restaurant-border);
+    background: #fff !important;
+    box-shadow: 0 3px 16px rgba(34, 48, 37, .04) !important;
+}
+
+.topbar .nav-link,
+.topbar .text-gray-600 {
+    color: #46534a !important;
+}
+
+.topbar .img-profile {
+    border: 2px solid #e8eee8;
+    object-fit: cover;
+}
+
+.container-fluid {
+    padding-right: 1.75rem;
+    padding-left: 1.75rem;
+}
+
+.text-primary,
+.text-info {
+    color: var(--restaurant-green) !important;
+}
+
+.btn-primary,
+.bg-primary,
+.progress-bar.bg-primary {
+    border-color: var(--restaurant-green) !important;
+    background-color: var(--restaurant-green) !important;
+}
+
+.btn-primary {
+    border-radius: 8px;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    border-color: var(--restaurant-green-deep) !important;
+    background-color: var(--restaurant-green-deep) !important;
+}
+
+.card {
+    overflow: hidden;
+    border: 1px solid var(--restaurant-border) !important;
+    border-radius: 14px !important;
+    background: #fff;
+    box-shadow: 0 5px 18px rgba(37, 50, 39, .045) !important;
+}
+
+.card-header {
+    border-bottom: 1px solid var(--restaurant-border);
+    background: #fff;
+}
+
+.card-body {
+    color: var(--restaurant-ink);
+}
+
+.border-left-primary,
+.border-left-success,
+.border-left-info,
+.border-left-warning {
+    border-left-width: 4px !important;
+}
+
+.border-left-primary {
+    border-left-color: var(--restaurant-green) !important;
+}
+
+.border-left-success {
+    border-left-color: #70927a !important;
+}
+
+.border-left-info {
+    border-left-color: #739c9c !important;
+}
+
+.border-left-warning {
+    border-left-color: var(--restaurant-accent) !important;
+}
+
+.text-gray-800 {
+    color: var(--restaurant-ink) !important;
+}
+
+.text-gray-300 {
+    color: #b6c1b6 !important;
+}
+
+.table-responsive {
+    margin: 20px 0;
+    overflow-x: auto;
+    border: 1px solid var(--restaurant-border);
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 5px 18px rgba(37, 50, 39, .045);
+}
+
+.table-wrapper {
+    min-width: 0;
+    padding: 24px;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: none;
+}
+
+.table-title {
+    margin: -24px -24px 18px;
+    padding: 20px 24px;
+    border-radius: 14px 14px 0 0;
+    background: var(--restaurant-green);
+}
+
+.table-title h2 {
+    font-size: 21px;
+}
+
+table.table {
+    margin-bottom: 0;
+    color: var(--restaurant-ink);
+}
+
+table.table thead th {
+    border-bottom: 1px solid var(--restaurant-border);
+    background: #f7f8f5;
+    color: #69756b;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .65px;
+    text-transform: uppercase;
+}
+
+table.table tr th,
+table.table tr td {
+    padding: 13px 15px;
+    border-color: #edf0eb;
+}
+
+table.table-striped tbody tr:nth-of-type(odd) {
+    background-color: #fafbf9;
+}
+
+table.table-striped.table-hover tbody tr:hover {
+    background: #f1f5f0;
+}
+
+table.table td a {
+    color: var(--restaurant-green);
+}
+
+.form-control,
+select.form-control,
+textarea.form-control {
+    border-color: #dce3db;
+    border-radius: 8px;
+    color: var(--restaurant-ink);
+}
+
+.form-control:focus {
+    border-color: #6f9277;
+    box-shadow: 0 0 0 .18rem rgba(76, 115, 84, .14);
+}
+
+.restaurant-welcome {
+    position: relative;
+    min-height: 210px;
+    padding: clamp(26px, 4vw, 46px);
+    border: 0;
+    background:
+        linear-gradient(110deg, rgba(32, 58, 41, .96), rgba(41, 72, 52, .9)),
+        url("../img/food.jpg") center / cover;
+    color: #fff;
+}
+
+.restaurant-welcome h1 {
+    max-width: 600px;
+    margin: 0 0 12px;
+    color: #fff;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(27px, 3.4vw, 40px);
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+.restaurant-welcome p {
+    margin: 0;
+    color: rgba(255, 255, 255, .75);
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.restaurant-welcome .welcome-role {
+    margin-top: 20px;
+    color: #f0c98e;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+@media (max-width: 767.98px) {
+    .topbar {
+        min-height: 64px;
+        padding: 0 1rem;
+    }
+
+    .container-fluid {
+        padding-right: 1rem;
+        padding-left: 1rem;
+    }
+
+    .table-wrapper {
+        padding: 16px;
+    }
+
+    .table-title {
+        margin: -16px -16px 14px;
+        padding: 17px 16px;
+    }
+}
